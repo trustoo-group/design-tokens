@@ -1,0 +1,46 @@
+{
+  "name": "@trustoo/design-tokens",
+  "version": "0.1.0",
+  "description": "Trustoo shared design tokens — single source of truth for colors, typography, spacing, etc.",
+  "type": "module",
+  "main": "dist/tokens.js",
+  "types": "dist/tokens.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/tokens.js",
+      "types": "./dist/tokens.d.ts"
+    },
+    "./css": "./dist/tokens.css",
+    "./tailwind": "./dist/tokens-tailwind.css",
+    "./json": "./dist/tokens.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "tokens",
+    "build.mjs",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "node build.mjs",
+    "verify": "node build.mjs --verify",
+    "postinstall": "node build.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "design-tokens",
+    "trustoo",
+    "css-variables",
+    "tailwind"
+  ],
+  "author": "Trustoo",
+  "license": "UNLICENSED",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trustoo-group/design-tokens.git"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

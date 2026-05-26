@@ -1,0 +1,29 @@
+# Verify that the design-tokens package builds successfully on every push.
+# Does NOT publish — consumers install directly from Git.
+
+name: Build & verify
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Verify build compiles
+        run: node build.mjs --verify
+
+      - name: Run full build
+        run: node build.mjs
+
+      - name: Show generated files
+        run: ls -la dist/

@@ -1,0 +1,35 @@
+{
+  "color": {
+    "accent": "#00f098",
+    "accent-soft": "rgb(0 240 152 / 0.1)",
+    "accent-strong": "#00d488",
+
+    "brand": "#0b3b5a",
+    "brand-soft": "#132a41",
+    "brand-deep": "#051a27",
+
+    "violet": "#6534ff",
+    "violet-soft": "rgb(101 52 255 / 0.1)",
+
+    "surface": "#ffffff",
+    "surface-subtle": "#f5f6f8",
+    "surface-muted": "#dedede",
+    "surface-inverse": "#0b3b5a",
+    "surface-deep": "#051a27",
+
+    "text-primary": "#051a27",
+    "text-secondary": "#132a41",
+    "text-tertiary": "rgb(5 26 39 / 0.65)",
+    "text-muted": "rgb(5 26 39 / 0.4)",
+    "text-inverse": "#ffffff",
+    "text-inverse-muted": "rgb(255 255 255 / 0.64)",
+
+    "border": "#dedede",
+    "border-strong": "#b1b1b1",
+    "border-inverse": "rgb(255 255 255 / 0.16)",
+
+    "success": "#00f098",
+    "error": "#dc2626",
+    "warning": "#f59e0b"
+  }
+}

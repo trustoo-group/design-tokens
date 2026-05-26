@@ -1,0 +1,11 @@
+{
+  "container": {
+    "max": "80rem"
+  },
+  "gutter": "1.5rem",
+  "header": {
+    "height": "6.625rem",
+    "height-scrolled": "5.25rem",
+    "height-mobile": "3.5625rem"
+  }
+}
