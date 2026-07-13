@@ -68,9 +68,12 @@ function flattenToCssVars(obj, prefix = '') {
     const name = prefix ? `${prefix}-${key}` : key
 
     if (value && typeof value === 'object' && 'size' in value && 'lineHeight' in value) {
-      // Typography entry
+      // Typography entry — size + line-height, plus an optional letter-spacing.
       out.push({ name: `--${name}`, value: value.size })
       out.push({ name: `--${name}--line-height`, value: value.lineHeight })
+      if ('letterSpacing' in value) {
+        out.push({ name: `--${name}--letter-spacing`, value: value.letterSpacing })
+      }
     } else if (value && typeof value === 'object') {
       out.push(...flattenToCssVars(value, name))
     } else {
