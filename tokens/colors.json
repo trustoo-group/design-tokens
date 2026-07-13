@@ -23,7 +23,7 @@
     "text-muted": "rgb(5 26 39 / 0.4)",
     "text-inverse": "#ffffff",
     "text-inverse-muted": "rgb(255 255 255 / 0.64)",
-    "text-body": "#334b5e",
+    "text-body": "#2b3e4c",
 
     "border": "#dedede",
     "border-strong": "#b1b1b1",
